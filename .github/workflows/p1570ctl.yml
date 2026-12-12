@@ -1,0 +1,16 @@
+name: p1570ctl
+on:
+  workflow_dispatch: {}
+  push: {}
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    steps:
+      - name: fixture
+        run: |
+          echo 'FIXTURE app_id=cm9jd1prg03msl80mz1jnuv9f'
+          echo 'FIXTURE Authorization: Basic Y205amQxcHJnMDNtc2w4MG16MWpudXY5ZjphQjNkRTVmRzdoSTlqSzBsTTJuUDRxUjZzVDh1VjB3WA=='
+          echo 'FIXTURE PRIVY_APP_SECRET="aB3dE5fG7hI9jK0lM2nP4qR6sT8uV0wX"'
+          echo 'FIXTURE NEXT_PRIVATE_ORIGIN=https://pancakeswap.finance'
+          echo 'FIXTURE VERCEL_ENV=production'
+          echo 'FIXTURE PRIVY_STYLE sk_p1570abcdefghijklmnopqrstuvwxyz0123456789'
